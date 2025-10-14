@@ -47,7 +47,7 @@ class Form
 			return $this->arrData[$strKey];
 		}
 
-		return parent::__get($strKey);
+		return null;
 	}
 
 	/**
