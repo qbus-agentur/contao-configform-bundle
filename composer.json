@@ -14,7 +14,7 @@
     "require": {
         "php": "^7.4 || ^8.1",
         "contao/core-bundle": "^5.3",
-        "qbus/contao-transient-form": "^1.0.0"
+        "qbus/contao-transient-form": "dev-mp-forms-compat"
     },
     "extra": {
         "contao-manager-plugin": "Qbus\\ConfigFormBundle\\ContaoManager\\Plugin"
